@@ -1,14 +1,19 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-color-brand-primary: #D97706;
-  --color-color-brand-secondary: #1F1953;
-  --color-color-brand-white: #EAE8FE;
+  --color-brand-primary: #0A84FF;
+  --color-brand-secondary: #00C7A9;
+  --color-brand-white: #EAE8FE;
+  --color-brand-bg: #0A0F1A;
 }
 
 div,section,main,header,footer {
   display: flex;
 }
+
+
+
+
 .payload-richtext {
   display: block;
 }
@@ -16,7 +21,7 @@ div,section,main,header,footer {
 .payload-richtext h1, .payload-richtext h2, .payload-richtext h3, .payload-richtext h4, .payload-richtext h5, .payload-richtext h6 {
   font-family: 'Inter', sans-serif;
   font-weight: bold;
-  color: var(--color-color-brand-secondary);
+  color: var(--color-brand-secondary);
 }
 
 .payload-richtext h1 {
@@ -44,7 +49,7 @@ div,section,main,header,footer {
   font-size: 1rem;
   line-height: 1.5rem;
   margin-top: 16px;
-  color: var(--color-color-brand-secondary);
+  color: var(--color-brand-secondary);
 }
 
 .payload-richtext strong {

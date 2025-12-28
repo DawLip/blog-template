@@ -1,8 +1,8 @@
 import React from 'react'
 import './styles.css'
 
-import Footer from '@/components/Footer'
-import Header from '@/components/Header'
+import Footer from '@/components/structure/Footer'
+import Header from '@/components/structure/Header'
 
 export const metadata = {
   description: 'A blank template using Payload in a Next.js app.',

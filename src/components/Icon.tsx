@@ -1,4 +1,5 @@
 import React, { JSX } from 'react'
+import Logo from './icons/logo'
 
 type IconProps = {
   name: string
@@ -18,6 +19,7 @@ const icons: Record<string, JSX.Element> = {
       />
     </svg>
   ),
+  logo: <Logo />,
 }
 
 const Icon: React.FC<IconProps> = ({ name, size = 24, color = 'currentColor', className }) => {
